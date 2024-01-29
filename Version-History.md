@@ -1,3 +1,18 @@
+version 1.1.8<br>
+• changed "tokens" to "zonaite" because tokens were in "SkibidiToiletClickerBetter"
+
+version 1.1.7<br>
+• changed the misspelled "ling.jpeg" to "Images/link.jpeg"
+
+version 1.1.6<br>
+• changed "vhanged" in update log under v1.1.5 im sorry i had to
+
+version 1.1.5<br>
+• changed favicon to link
+
+version 1.1.4<br>
+• deleted a singular line!
+
 version 1.1.3<br>
 • fixed bug in which not having parentheses broke everything (me being really mad)
 
@@ -15,4 +30,4 @@ version 1.0.1<br>
 
 version 1.0.0<br>
 • Copied Everything From "SkibidiToiletClickerBetter"
-• used find and replace to change everything to be Zelda themed
+• used find and replace to change everything to be zelda themed
